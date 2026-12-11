@@ -183,6 +183,4 @@ The API endpoints were tested using Postman, including:
 
 SQLite is used as the development database.
 
-## Author
 
-**Gayathri P.S.**
